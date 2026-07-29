@@ -1,22 +1,3 @@
-ProfileMe.dev
-
-
-Introduction
-Skills
-Socials
-Badges
-Support
-Go home
-© 2026 Dan Cranney
-
-Follow me
-|
-Buy Me a Coffee
-Introduction
-Introduce yourself. Tell visitors about you and who you are.
-
-
-Next
 👋
 Hi! My name is:
 Mohamed Ibrahim
@@ -84,3 +65,4 @@ I'm available for remote opportunities and freelance projects involving Angular 
 🌍  I'm based in Egypt
 ✉️  You can contact me at mohamed.ibrahim4005@gmail.com
 ProfileMe.dev | Create an amazing GitHub profile in minutes
+](https://github.com/MohamedIbra26)](https://github.com/MohamedIbra26)
