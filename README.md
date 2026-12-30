@@ -2,13 +2,13 @@
 <h3 align="center">Senior Frontend Engineer &amp; Full Stack Developer · Angular &amp; .NET</h3>
 
 <p align="center">
-  <a href="https://portfolio-mohamed-ibrahim-developer.netlify.app/">
+  <a href="https://moibra97.github.io/portfolio/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1500&amp;color=149DAA&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=44&amp;lines=Full+Stack+Developer+%7C+Angular+%2B+.NET;TypeScript+%7C+C%23+%7C+ASP.NET+Core;Accessible+interfaces+and+shared+UI+libraries" alt="Full stack development with Angular, TypeScript, C# and ASP.NET Core" />
   </a>
 </p>
 <p align="center">
   <a href="https://www.linkedin.com/in/mohamed-ibrahim-1b704a227/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
-  <a href="https://portfolio-mohamed-ibrahim-developer.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-086B70?style=for-the-badge" /></a>
+  <a href="https://moibra97.github.io/portfolio/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-086B70?style=for-the-badge" /></a>
   <a href="mailto:mohamed.ibrahim4005@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email-203853?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
 </p>
 
@@ -28,7 +28,7 @@ I enjoy figuring out which parts of a product should be shared. In a digital lib
 
 - **Angular architecture** — standalone components, Signals, RxJS, NgRx and Nx workspaces
 - **Backend development** — C#, .NET, ASP.NET Core, MVC and REST APIs
-- **Interfaces** — Angular Material, PrimeNG, accessible forms and reusable components
+- **Design systems** — design tokens, reusable Angular components, accessible forms, Angular Material and PrimeNG
 - **Performance and testing** — lazy loading, OnPush, SSR, Vitest, Jest and Playwright
 
 ### 🚀 Explore my code
@@ -37,7 +37,7 @@ I enjoy figuring out which parts of a product should be shared. In a digital lib
 | --- | --- |
 | [AngularJS 1.8 to Angular 21](https://github.com/MoIbra97/angular-upgrade-showcase) | Compare two versions of a support ticket app. Follow the [migration notes](https://github.com/MoIbra97/angular-upgrade-showcase/blob/main/MIGRATION.md) from controllers and `$scope` to standalone components, Signals and seven Vitest tests. |
 | [Accessible profile settings](https://github.com/MoIbra97/project_accessibility) | Try the form and confirmation dialog using only a keyboard. Check how errors reach screen readers and where focus returns when the dialog closes. |
-| [Portfolio](https://portfolio-mohamed-ibrahim-developer.netlify.app/) | Explore how I organize Angular features, share UI components and handle state across applications. |
+| [Portfolio](https://moibra97.github.io/portfolio/) | Explore nine case studies and the [Angular source](https://github.com/MoIbra97/portfolio), including shared components, design tokens and state management. |
 
 ### 🏗️ What I’ve built with teams
 
@@ -62,4 +62,4 @@ I enjoy figuring out which parts of a product should be shared. In a digital lib
 
 I’m open to remote senior frontend and full stack roles, as well as select freelance projects involving Angular and .NET.
 
-[LinkedIn](https://www.linkedin.com/in/mohamed-ibrahim-1b704a227/) · [Portfolio](https://portfolio-mohamed-ibrahim-developer.netlify.app/) · [Email](mailto:mohamed.ibrahim4005@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mohamed-ibrahim-1b704a227/) · [Portfolio](https://moibra97.github.io/portfolio/) · [Email](mailto:mohamed.ibrahim4005@gmail.com)
