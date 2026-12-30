@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I’m Mohamed Ibrahim 👋</h1>
-<h3 align="center">Senior Frontend Engineer · Angular &amp; TypeScript</h3>
+<h3 align="center">Senior Frontend Engineer &amp; Full Stack Developer · Angular &amp; .NET</h3>
 
 <p align="center">
   <a href="https://portfolio-mohamed-ibrahim-developer.netlify.app/">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1500&amp;color=149DAA&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=44&amp;lines=Enterprise+software+and+public+services;AngularJS+to+modern+Angular;Accessible+interfaces+and+shared+UI+libraries" alt="Enterprise software, public services and Angular modernization" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1500&amp;color=149DAA&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=44&amp;lines=Full+Stack+Developer+%7C+Angular+%2B+.NET;TypeScript+%7C+C%23+%7C+ASP.NET+Core;Accessible+interfaces+and+shared+UI+libraries" alt="Full stack development with Angular, TypeScript, C# and ASP.NET Core" />
   </a>
 </p>
 <p align="center">
@@ -16,17 +16,18 @@
 
 ### 🧑‍💻 About me
 
-I’m a frontend engineer based in Egypt. I build Angular applications for people who need to search court records, manage memberships, process payments or review a sales pipeline.
+I’m a full stack developer based in Egypt, specializing in Angular and TypeScript. I work with C# and ASP.NET Core on the backend. My applications help people search court records, manage memberships, process payments and review sales pipelines.
 
 I enjoy figuring out which parts of a product should be shared. In a digital library, I moved filtering, pagination and loading states into a single store so developers could change list behavior in one place.
 
 ### 🛠️ My stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap,git,github,vitest,vscode&amp;perline=6" alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind CSS, Bootstrap, Git, GitHub, Vitest and VS Code" />
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,cs,dotnet,html,css,sass,tailwind,bootstrap,git,github,vitest,vscode&amp;perline=7" alt="Angular, TypeScript, JavaScript, C#, .NET, HTML, CSS, Sass, Tailwind CSS, Bootstrap, Git, GitHub, Vitest and VS Code" />
 </p>
 
 - **Angular architecture** — standalone components, Signals, RxJS, NgRx and Nx workspaces
+- **Backend development** — C#, .NET, ASP.NET Core, MVC and REST APIs
 - **Interfaces** — Angular Material, PrimeNG, accessible forms and reusable components
 - **Performance and testing** — lazy loading, OnPush, SSR, Vitest, Jest and Playwright
 
@@ -59,6 +60,6 @@ I enjoy figuring out which parts of a product should be shared. In a digital lib
 
 ### 💬 Let’s connect
 
-I’m open to remote senior frontend roles and selected freelance projects, especially Angular upgrades, frontend architecture and accessibility.
+I’m open to remote senior frontend and full stack roles, as well as select freelance projects involving Angular and .NET.
 
 [LinkedIn](https://www.linkedin.com/in/mohamed-ibrahim-1b704a227/) · [Portfolio](https://portfolio-mohamed-ibrahim-developer.netlify.app/) · [Email](mailto:mohamed.ibrahim4005@gmail.com)
