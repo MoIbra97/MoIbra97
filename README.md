@@ -1,41 +1,64 @@
-Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Mohamed Ibrahim
-========================================================================================================================================
+<h1 align="center">Hi, I’m Mohamed Ibrahim 👋</h1>
+<h3 align="center">Senior Frontend Engineer · Angular &amp; TypeScript</h3>
 
-Senior Frontend Engineer | Angular 21+ | TypeScript | Nx Monorepos | Signals | Tailwind CSS | Building Scalable Enterprise Applications
----------------------------------------------------------------------------------------------------------------------------------------
-
-I am a Senior Frontend Engineer with 5+ years of experience building scalable, high-performance web applications using modern Angular. My expertise includes Angular 21+, TypeScript, Signals, Signal Forms, RxJS, Nx Monorepos, Tailwind CSS, PrimeNG, Angular Material, and REST APIs.
-
-I specialize in developing enterprise-grade applications with clean architecture, reusable component libraries, feature-based project structures, and maintainable codebases. I focus on performance optimization, accessibility, responsive design, and delivering excellent user experiences.
-
-My experience includes HR systems, ERP platforms, dashboards, digital libraries, KPI and performance management modules, and large-scale business applications. I enjoy transforming complex business requirements into intuitive, efficient, and reliable frontend solutions.
-
-I follow modern Angular best practices including Standalone Components, Signals-first architecture, strict TypeScript, lazy loading, state management, and scalable Nx workspace organization. I also collaborate closely with designers, backend engineers, QA teams, and product managers to deliver production-ready software.
-
-I'm available for remote opportunities and freelance projects involving Angular development, frontend architecture, UI implementation, application modernization, performance optimization, and long-term product development. My goal is to build fast, maintainable, and scalable applications that provide real business value.
-
-* 🌍  I'm based in Egypt
-* ✉️  You can contact me at [mohamed.ibrahim4005@gmail.com](mailto:mohamed.ibrahim4005@gmail.com)
-
-<p align="left">
-<a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://angular.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/angularjs-colored.svg" alt="Angular" title="Angular" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" alt="HTML5" title="HTML5" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" alt="Bootstrap" title="Bootstrap" width="36" height="36" /></a><a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" alt="CSS3" title="CSS3" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://sass-lang.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/sass-colored.svg" alt="Sass" title="Sass" width="36" height="36" /></a><a href="https://www.figma.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a><a href="https://dotnet.microsoft.com/en-us/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/dot-net-colored.svg" alt=".NET" title=".NET" width="36" height="36" /></a><a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/laravel-colored.svg" alt="Laravel" title="Laravel" width="36" height="36" /></a>
+<p align="center">
+  <a href="https://portfolio-mohamed-ibrahim-developer.netlify.app/">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=19&amp;duration=2800&amp;pause=1500&amp;color=149DAA&amp;center=true&amp;vCenter=true&amp;width=650&amp;height=44&amp;lines=Enterprise+software+and+public+services;AngularJS+to+modern+Angular;Accessible+interfaces+and+shared+UI+libraries" alt="Enterprise software, public services and Angular modernization" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohamed-ibrahim-1b704a227/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" /></a>
+  <a href="https://portfolio-mohamed-ibrahim-developer.netlify.app/"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-086B70?style=for-the-badge" /></a>
+  <a href="mailto:mohamed.ibrahim4005@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email-203853?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" /></a>
 </p>
 
-### Socials
+---
 
-<p align="left"> <a href="https://www.github.com/MohamedIbra26" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a> <a href="https://www.linkedin.com/in/mohamed-ibrahim-1b704a227" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" title="LinkedIn" /> </picture> </a></p>
-<a href="https://www.github.com/MohamedIbra26" target="_blank" rel="noreferrer"><img
-src="https://img.shields.io/github/followers/MohamedIbra26?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
-### Badges
+### 🧑‍💻 About me
 
-<b>My GitHub Stats</b>
+I’m a frontend engineer based in Egypt. I build Angular applications for people who need to search court records, manage memberships, process payments or review a sales pipeline.
 
-<a href="http://www.github.com/MohamedIbra26"><img src="https://github-readme-stats.vercel.app/api?username=MohamedIbra26&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="MohamedIbra26's GitHub stats" /></a>
+I enjoy figuring out which parts of a product should be shared. In a digital library, I moved filtering, pagination and loading states into a single store so developers could change list behavior in one place.
 
-<a href="http://www.github.com/MohamedIbra26"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MohamedIbra26&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
+### 🛠️ My stack
 
-<a href="https://github.com/MohamedIbra26" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedIbra26&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=angular,ts,js,html,css,sass,tailwind,bootstrap,git,github,vitest,vscode&amp;perline=6" alt="Angular, TypeScript, JavaScript, HTML, CSS, Sass, Tailwind CSS, Bootstrap, Git, GitHub, Vitest and VS Code" />
+</p>
 
-<b>Top Repositories</b>
+- **Angular architecture** — standalone components, Signals, RxJS, NgRx and Nx workspaces
+- **Interfaces** — Angular Material, PrimeNG, accessible forms and reusable components
+- **Performance and testing** — lazy loading, OnPush, SSR, Vitest, Jest and Playwright
 
-<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
+### 🚀 Explore my code
+
+| Project | What to look for |
+| --- | --- |
+| [AngularJS 1.8 to Angular 21](https://github.com/MoIbra97/angular-upgrade-showcase) | Compare two versions of a support ticket app. Follow the [migration notes](https://github.com/MoIbra97/angular-upgrade-showcase/blob/main/MIGRATION.md) from controllers and `$scope` to standalone components, Signals and seven Vitest tests. |
+| [Accessible profile settings](https://github.com/MoIbra97/project_accessibility) | Try the form and confirmation dialog using only a keyboard. Check how errors reach screen readers and where focus returns when the dialog closes. |
+| [Portfolio](https://portfolio-mohamed-ibrahim-developer.netlify.app/) | Explore how I organize Angular features, share UI components and handle state across applications. |
+
+### 🏗️ What I’ve built with teams
+
+- **Public services** — Developed membership, record and payment screens for thousands of engineers, along with advanced search for a judicial portal.
+- **Commercial operations** — Built the frontend for CRM, sales, projects and reporting, with role-based navigation and approval workflows.
+- **Performance reviews** — Built an evaluation flow where managers score weighted KPIs and employees review, comment on and acknowledge the results.
+- **Frontend delivery** — Took 6+ web applications from architecture to deployment at Misk and mentored developers through code reviews.
+
+### 📊 GitHub activity
+
+<p align="center">
+  <a href="https://github.com/MoIbra97"><img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=MoIbra97&amp;theme=tokyo-night&amp;hide_border=true&amp;radius=8&amp;custom_title=Contributions%20over%20the%20last%20month" alt="Mohamed Ibrahim’s GitHub contribution graph" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/MoIbra97?tab=repositories"><img src="https://img.shields.io/badge/Public_repositories-View_code-087C85?style=flat-square&amp;logo=github" alt="Browse my public repositories" /></a>
+  <a href="https://github.com/MoIbra97/angular-upgrade-showcase/commits"><img src="https://img.shields.io/github/last-commit/MoIbra97/angular-upgrade-showcase?label=Angular%20migration&amp;style=flat-square&amp;color=087C85" alt="Latest Angular migration commit" /></a>
+  <a href="https://github.com/MoIbra97/project_accessibility/commits"><img src="https://img.shields.io/github/last-commit/MoIbra97/project_accessibility?label=Accessibility&amp;style=flat-square&amp;color=087C85" alt="Latest accessibility commit" /></a>
+</p>
+
+### 💬 Let’s connect
+
+I’m open to remote senior frontend roles and selected freelance projects, especially Angular upgrades, frontend architecture and accessibility.
+
+[LinkedIn](https://www.linkedin.com/in/mohamed-ibrahim-1b704a227/) · [Portfolio](https://portfolio-mohamed-ibrahim-developer.netlify.app/) · [Email](mailto:mohamed.ibrahim4005@gmail.com)
